@@ -1,0 +1,9 @@
+POST http://127.0.0.1:8001/ingest
+Content-Type: application/json
+
+{"paths": ["D:/rag-app/data/sample.txt"]}
+
+POST http://127.0.0.1:8001/chat
+Content-Type: application/json
+
+{"question": "When did the Mars rover land?"}
